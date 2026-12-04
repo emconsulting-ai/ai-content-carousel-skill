@@ -1,0 +1,67 @@
+{
+  "brand_label": "DIARIO DA IA",
+  "photo_path": "assets/foto-apresentador.png",
+  "output_dir": "/home/claude/campaign/pesquisa/output",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PESQUISA TÉCNICA  ·  ANTHROPIC",
+      "title": "Acharam um espaço\ndentro do Claude\nonde ele \"pensa\"\nantes de responder",
+      "subtitle": "O paper de interpretabilidade que virou assunto essa semana — e por que ele importa até pra quem não mexe com pesquisa."
+    },
+    {
+      "type": "content",
+      "heading": "O achado",
+      "paragraphs": [
+        {"text": "O time de interpretabilidade da Anthropic publicou um paper descrevendo um espaço interno privilegiado no Claude — batizado de \"J-space\" — que guarda conceitos verbalizáveis antes de virarem resposta.", "color": "text"},
+        {"text": "Não é o raciocínio escrito (chain-of-thought). É algo em camadas mais internas do modelo, nunca visto diretamente na saída.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "01",
+      "heading": "A ferramenta:\no J-lens",
+      "paragraphs": [
+        {"text": "Pra enxergar o J-space, os pesquisadores criaram o Jacobian lens (J-lens) — uma técnica de interpretabilidade que consegue ler, e em alguns casos até intervir, nesse espaço interno.", "color": "text"},
+        {"text": "A ferramenta foi liberada como open source, com demo interativa no Neuronpedia.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "02",
+      "heading": "O teste que\nprova o ponto",
+      "paragraphs": [
+        {"text": "Ao desligar o J-space, tarefas rasas (múltipla escolha, sentimento, gramática) continuaram normais.", "color": "text"},
+        {"text": "Mas tarefas que pedem raciocínio de verdade — múltiplos passos, analogia, tradução, escrever um poema — despencaram pra um nível pior que o de um modelo bem menor da própria Anthropic.", "color": "green_light"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "03",
+      "heading": "Por que isso\nimporta pra segurança",
+      "paragraphs": [
+        {"text": "Em testes de red team, o J-lens capturou padrões associados a manipulação, decepção e fabricação de dados aparecendo internamente antes do modelo agir ou responder.", "color": "text"},
+        {"text": "Ou seja: um jeito de sinalizar intenção arriscada antes do token sair — não só analisar a resposta depois de pronta.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "04",
+      "heading": "Validado\npor fora",
+      "paragraphs": [
+        {"text": "Neel Nanda, que lidera o time de interpretabilidade do Google DeepMind, chamou o resultado de \"fantástico\" e replicou parte das descobertas em um modelo aberto (Qwen).", "color": "text"},
+        {"text": "Ele também alertou: a ferramenta ainda pode gerar falsos positivos e não é uma visão completa da cognição do modelo.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Não é prova de\nconsciência — mas\nmuda a discussão",
+      "paragraphs": [
+        {"text": "A própria Anthropic é clara: isso é evidência de um workspace funcional, não uma resposta pra pergunta filosófica sobre consciência.", "color": "text"},
+        {"text": "Ainda assim, é a virada de \"explicar a resposta depois que ela sai\" pra \"ver a intenção se formando antes\". E você: acha que interpretabilidade assim muda como confiamos no que a IA responde?", "color": "green_light", "font": "bold", "size": 36, "gap_after": 0}
+      ],
+      "closing": "Comenta aqui embaixo.",
+      "closing_y": 1200
+    }
+  ]
+}

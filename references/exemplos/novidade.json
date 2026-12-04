@@ -1,0 +1,67 @@
+{
+  "brand_label": "DIARIO DA IA",
+  "photo_path": "assets/foto-apresentador.png",
+  "output_dir": "/home/claude/campaign/novidade/output",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "NOVIDADE IA  ·  9 DE JULHO DE 2026",
+      "title": "O dia mais\nlotado da história\ndos modelos de IA",
+      "subtitle": "Três laboratórios lançaram modelo de fronteira no mesmo dia — e a guerra de preço entre eles ficou séria."
+    },
+    {
+      "type": "content",
+      "heading": "O que aconteceu",
+      "paragraphs": [
+        {"text": "No mesmo dia, GPT-5.6 (OpenAI), Grok 4.5 (xAI) e o Muse Spark 1.1 (Meta) ficaram publicamente disponíveis — cada um vindo de uma estratégia diferente de lançamento.", "color": "text"},
+        {"text": "Resultado: pela primeira vez, 5 famílias de modelo de fronteira estão acessíveis via API ao mesmo tempo.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "01",
+      "heading": "GPT-5.6 chegou\npra todo mundo",
+      "paragraphs": [
+        {"text": "A OpenAI liberou as três variantes — Sol, Terra e Luna — pro público geral, depois de um período de revisão junto ao governo dos EUA previsto numa ordem executiva de junho.", "color": "text"},
+        {"text": "Sol é o modelo mais forte da linha; Terra promete desempenho parecido ao GPT-5.5 por metade do preço; Luna é a opção mais barata.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "02",
+      "heading": "Grok 4.5 também\nficou público",
+      "paragraphs": [
+        {"text": "A xAI lançou o Grok 4.5 no mesmo dia, se posicionando como \"classe Opus\" — mas mais rápido e mais barato por token, segundo a empresa.", "color": "text"},
+        {"text": "É a segunda vez em poucos meses que um lançamento de fronteira muda o discurso de preço x performance do mercado.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "03",
+      "heading": "A Meta entrou\nna corrida de API",
+      "paragraphs": [
+        {"text": "O Muse Spark 1.1, da Meta Superintelligence Labs, foi aberto em preview público — rompendo com o histórico da empresa de manter os modelos mais fortes só pra dentro dos próprios produtos.", "color": "text"},
+        {"text": "É um modelo de classe agêntica, com contexto de 1M de tokens e uso de computador.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "04",
+      "heading": "A variável que\nmais importa agora:\npreço",
+      "paragraphs": [
+        {"text": "Do mais barato ao mais caro por token, o mercado de fronteira nunca teve uma diferenciação de custo tão explícita entre modelos de ponta.", "color": "text"},
+        {"text": "Pra empresas sob pressão pra racionalizar gasto com IA, isso muda a conta rápido — inclusive na hora de decidir onde rodar cada tipo de tarefa.", "color": "green_light"}
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "O que isso muda\npra quem usa IA\nno dia a dia",
+      "paragraphs": [
+        {"text": "Com tantos modelos de fronteira acessíveis ao mesmo tempo, a decisão deixou de ser \"qual é o melhor\" e virou \"qual modelo pra qual tarefa, a qual custo\".", "color": "text"},
+        {"text": "E você: já testou algum desses lançamentos de hoje?", "color": "green_light", "font": "bold", "size": 40, "gap_after": 0}
+      ],
+      "closing": "Comenta aqui embaixo.",
+      "closing_y": 1150
+    }
+  ]
+}

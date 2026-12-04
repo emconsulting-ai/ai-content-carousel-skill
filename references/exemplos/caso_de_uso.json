@@ -1,0 +1,67 @@
+{
+  "brand_label": "DIARIO DA IA",
+  "photo_path": "assets/foto-apresentador.png",
+  "output_dir": "/home/claude/campaign/caso_uso/output",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "CASO DE USO  ·  VAREJO + JURÍDICO",
+      "title": "A IA achou\nR$ 2,3 milhões\nescondidos nos\ncontratos",
+      "subtitle": "Como uma rede de varejo com mais de 3.000 contratos ativos usou IA pra revisar fornecedores — e o que sobrou de dinheiro na mesa."
+    },
+    {
+      "type": "content",
+      "heading": "O contexto",
+      "paragraphs": [
+        {"text": "Uma empresa de varejo com mais de 3.000 contratos ativos de fornecedores implementou uma solução de IA pra revisão contratual — dentro de uma onda mais ampla de adoção de IA jurídica em 2026.", "color": "text"},
+        {"text": "O objetivo inicial era simples: dar conta do volume de contratos novos sem aumentar o time jurídico.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "01",
+      "heading": "O problema",
+      "paragraphs": [
+        {"text": "A revisão manual de cada contrato novo levava, em média, 5 dias — um gargalo real pro jurídico acompanhar o ritmo do negócio.", "color": "text"},
+        {"text": "Com o volume de fornecedores crescendo, esse prazo virava risco: contrato parado esperando revisão é operação parada esperando contrato.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "02",
+      "heading": "A solução",
+      "paragraphs": [
+        {"text": "Uma plataforma de IA para revisão contratual (CLM) passou a ler os contratos automaticamente: identificando cláusulas-chave, termos fora do padrão e riscos potenciais.", "color": "text"},
+        {"text": "Não era só \"gerar resumo\" — era comparar cada contrato novo contra os modelos aprovados da empresa.", "color": "grey"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "03",
+      "heading": "O resultado\ndireto",
+      "paragraphs": [
+        {"text": "O tempo médio de revisão de um contrato novo caiu de 5 dias para 4 horas.", "color": "green_light"},
+        {"text": "Isso, sozinho, já justificaria o projeto — mas não foi o ganho mais importante.", "color": "text"}
+      ]
+    },
+    {
+      "type": "content",
+      "number": "04",
+      "heading": "O que ninguém\ntinha visto",
+      "paragraphs": [
+        {"text": "Ao rodar sobre a base de contratos já existentes, o sistema encontrou cláusulas de renovação automática desfavoráveis em 127 contratos — que vinham passando despercebidas havia tempo.", "color": "text"},
+        {"text": "A correção dessas cláusulas gerou uma economia estimada em R$ 2,3 milhões em renegociações.", "color": "green_light"}
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "A IA não só\nacelerou — ela achou\nrisco que passou\ndespercebido",
+      "paragraphs": [
+        {"text": "O ganho de velocidade (5 dias → 4 horas) é o que chama atenção primeiro. Mas o valor real apareceu quando a IA vasculhou contratos antigos que ninguém ia reler.", "color": "text"},
+        {"text": "E você: quantos contratos \"esquecidos\" existem na sua operação agora mesmo?", "color": "green_light", "font": "bold", "size": 38, "gap_after": 0}
+      ],
+      "closing": "Comenta aqui embaixo.",
+      "closing_y": 1180
+    }
+  ]
+}
